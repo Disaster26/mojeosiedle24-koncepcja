@@ -1,0 +1,506 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow" data-podglad>
+<title>Zarządzanie wspólnotami mieszkaniowymi, pogotowie 24/7 | Moje Osiedle24</title>
+<meta name="description" content="Zarządzanie i administrowanie nieruchomościami, obsługa wspólnot mieszkaniowych, utrzymanie czystości i pogotowie techniczne 24/7. Mazowsze i Górny Śląsk. Tel. 602 200 600.">
+<link rel="canonical" href="https://mojeosiedle24.pl/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Moje Osiedle24 - zarządzanie wspólnotami mieszkaniowymi">
+<meta property="og:description" content="Administrowanie, księgowość, czystość i pogotowie techniczne 24/7 dla osiedli na Mazowszu i Górnym Śląsku.">
+<meta property="og:image" content="img/og.jpg">
+<meta name="theme-color" content="#af1a21">
+<link rel="icon" href="img/favicon.png">
+<link rel="preload" href="fonts/saira-rdzen.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/figtree-rdzen.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="img/hero-tel-900.webp" media="(max-width: 760px)" imagesrcset="img/hero-tel-540.webp 540w, img/hero-tel-900.webp 900w" imagesizes="100vw" fetchpriority="high">
+<link rel="preload" as="image" href="img/hero-1920.webp" media="(min-width: 761px)" imagesrcset="img/hero-1280.webp 1280w, img/hero-1920.webp 1920w, img/hero-2560.webp 2560w" imagesizes="100vw" fetchpriority="high">
+<style>
+@font-face{font-family:"Saira";font-style:normal;font-weight:100 900;font-display:swap;src:url(fonts/saira-rdzen.woff2) format("woff2");unicode-range:U+0020-007E,U+00A0,U+00A9,U+00AB,U+00B0,U+00B7,U+00BB,U+00D3,U+00F3,U+2013,U+2018-2019,U+201C-201E,U+2022,U+2026}
+@font-face{font-family:"Saira";font-style:normal;font-weight:100 900;font-display:swap;src:url(fonts/saira-pl.woff2) format("woff2");unicode-range:U+0104-0107,U+0118-0119,U+0141-0144,U+015A-015B,U+0179-017C}
+@font-face{font-family:"Figtree";font-style:normal;font-weight:300 900;font-display:swap;src:url(fonts/figtree-rdzen.woff2) format("woff2");unicode-range:U+0020-007E,U+00A0,U+00A9,U+00AB,U+00B0,U+00B7,U+00BB,U+00D3,U+00F3,U+2013,U+2018-2019,U+201C-201E,U+2022,U+2026}
+@font-face{font-family:"Figtree";font-style:normal;font-weight:300 900;font-display:swap;src:url(fonts/figtree-pl.woff2) format("woff2");unicode-range:U+0104-0107,U+0118-0119,U+0141-0144,U+015A-015B,U+0179-017C}
+:root{--cz:#af1a21;--cz2:#8f141a;--gf:#4d4d4d;--ciem:#1f2022;--tx:#26282b;--mut:#585c62;--szary:#f1f3f5;--linia:#dde1e5;--hh:68px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:var(--hh)}
+body{margin:0;font-family:Figtree,system-ui,sans-serif;font-size:17px;line-height:1.6;color:var(--tx);background:#fff;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:Saira,system-ui,sans-serif;color:var(--ciem);line-height:1.08;margin:0;letter-spacing:-.005em}
+h2{font-size:clamp(30px,4vw,50px);font-weight:700}
+h3{font-size:22px;font-weight:650}
+p{margin:0}
+.w{max-width:1260px;margin:0 auto;padding:0 24px}
+.sek{padding:clamp(64px,9vw,120px) 0}
+.szara{background:var(--szary)}
+.wst{max-width:660px;margin-top:18px;color:var(--mut);font-size:18px}
+/* znak domu z logo: czerwony kontur obejmuje szary dom */
+.dom-znak{width:46px;height:40px;flex:none}
+/* nagłówek sekcji: czerwony dach nad tytułem */
+.tyt{position:relative;padding-top:30px}
+.tyt:before{content:"";position:absolute;left:0;top:0;width:58px;height:22px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 58 22'%3E%3Cpath d='M2 22V20L29 3L56 20V22' fill='none' stroke='%23af1a21' stroke-width='4'/%3E%3C/svg%3E") no-repeat}
+/* przyciski */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;background:var(--cz);color:#fff;font-weight:700;font-size:17px;text-decoration:none;border:0;cursor:pointer;font-family:inherit;transition:background .2s;clip-path:polygon(0 0,calc(100% - 14px) 0,100% 50%,calc(100% - 14px) 100%,0 100%)}
+.btn{padding-right:38px}
+.btn:hover{background:var(--cz2)}
+.btn.jasny{background:#fff;color:var(--ciem)}
+.btn.jasny:hover{background:#e9ecef}
+.btn.obrys{background:none;color:var(--ciem);clip-path:none;border:2px solid var(--ciem);padding:0 22px}
+.btn.obrys:hover{background:var(--ciem);color:#fff}
+.tel-duzy{font-family:Saira,sans-serif;font-weight:700;text-decoration:none;white-space:nowrap}
+/* nagłówek strony */
+.nag{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--linia);height:var(--hh)}
+.nag .w{height:100%;display:flex;align-items:center;gap:26px;max-width:1440px}
+.logo{flex:none;display:block}
+.logo img{width:168px;height:auto}
+.menu{display:flex;gap:22px;margin-left:auto}
+.menu a{text-decoration:none;font-weight:600;font-size:15.5px;color:var(--ciem)}
+.menu a:hover,.menu a[aria-current]{color:var(--cz)}
+.strefa{display:inline-flex;align-items:center;gap:9px;height:42px;padding:0 14px;border:1.5px solid var(--gf);color:var(--ciem);text-decoration:none;font-weight:700;font-size:15px;white-space:nowrap}
+.strefa svg{width:20px;height:18px}
+.strefa:hover{border-color:var(--cz);color:var(--cz)}
+.nag .tel{display:flex;flex-direction:column;line-height:1.1;text-decoration:none;white-space:nowrap}
+.nag .tel small{font-size:12.5px;color:var(--mut);font-weight:600}
+.nag .tel b{font-family:Saira,sans-serif;font-size:19px;color:var(--cz);font-weight:700}
+.burger{display:none;margin-left:auto;background:none;border:1.5px solid var(--gf);height:44px;padding:0 14px;font:700 15px Figtree,sans-serif;color:var(--ciem);cursor:pointer;align-items:center;gap:8px}
+.mmenu{display:none}
+/* hero */
+.hero{position:relative;min-height:calc(100svh - var(--hh));display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:#3b4a3a}
+.hero picture,.hero picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero picture img{object-position:50% 55%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(18,19,21,.86) 0%,rgba(18,19,21,.62) 36%,rgba(18,19,21,.08) 64%,rgba(18,19,21,0) 100%),linear-gradient(0deg,rgba(18,19,21,.5) 0%,rgba(18,19,21,0) 35%)}
+.hero .w{position:relative;z-index:2;width:100%;max-width:1440px;padding-top:56px;padding-bottom:clamp(44px,8vh,96px)}
+/* tekst wpisany w czerwony kontur domu z logo */
+.dom-wrap{max-width:780px}
+.dom{position:relative;padding:0 0 30px 34px;border-left:5px solid var(--cz)}
+.dom:after{content:"";position:absolute;left:-29px;bottom:-5px;width:29px;height:5px;background:var(--cz)}
+.dach{display:block;width:min(440px,92%);height:auto;margin-left:2.5px;overflow:visible}
+.dach path{stroke-width:5}
+.dom h1{padding-top:18px}
+.hero h1{color:#fff;font-size:clamp(36px,4.6vw,68px);font-weight:700}
+.hero .lead{margin-top:20px;max-width:560px;font-size:clamp(17px,1.3vw,20px);color:#eef0f2}
+.hero .akcje{margin-top:30px;display:flex;flex-wrap:wrap;align-items:center;gap:16px 28px}
+.hero .p24{display:flex;flex-direction:column;line-height:1.15;text-decoration:none;color:#fff}
+.hero .p24 small{font-size:14px;font-weight:600;color:#e3e6e9}
+.hero .p24 b{font-family:Saira,sans-serif;font-size:28px;font-weight:700}
+.hero .adr{position:absolute;right:24px;bottom:clamp(44px,8vh,96px);z-index:2;text-align:right;font-size:15px;color:#f3f4f6;text-shadow:0 1px 10px rgba(0,0,0,.6);max-width:300px}
+/* mieszkaniec / zarząd */
+.dwa{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:52px;border:1px solid var(--linia)}
+.drzwi{padding:clamp(28px,4vw,52px);position:relative}
+.drzwi+.drzwi{border-left:1px solid var(--linia);background:var(--szary)}
+.drzwi .gora{display:flex;align-items:center;gap:16px;margin-bottom:22px}
+.drzwi h3{font-size:clamp(24px,2.3vw,30px)}
+.drzwi ul{list-style:none;margin:0 0 30px;padding:0}
+.drzwi li{padding:14px 0 14px 34px;border-top:1px solid var(--linia);position:relative}
+.drzwi li:last-child{border-bottom:1px solid var(--linia)}
+.drzwi li:before{content:"";position:absolute;left:2px;top:21px;width:16px;height:9px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 9'%3E%3Cpath d='M1 8L8 2L15 8' fill='none' stroke='%23af1a21' stroke-width='2.4'/%3E%3C/svg%3E") no-repeat}
+.drzwi li b{color:var(--ciem)}
+.drzwi .akc{display:flex;flex-wrap:wrap;gap:14px 22px;align-items:center}
+.drzwi .akc .tel-duzy{font-size:22px;color:var(--cz)}
+/* oferta */
+.uslugi{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:52px}
+.usl{background:#fff;display:flex;flex-direction:column;text-decoration:none;color:inherit;position:relative}
+.usl .fot{aspect-ratio:4/3;overflow:hidden;position:relative}
+.usl .fot img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.usl:hover .fot img{transform:scale(1.03)}
+.usl .fot:after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:34px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 34' preserveAspectRatio='none'%3E%3Cpath d='M0 34L200 2L400 34Z' fill='%23fff'/%3E%3C/svg%3E") no-repeat;background-size:100% 100%}
+.usl .tr{padding:8px 28px 30px;display:flex;flex-direction:column;flex:1}
+.usl h3{margin-bottom:12px}
+.usl p{color:var(--mut);font-size:16px;flex:1}
+.usl .wiecej{margin-top:20px;font-weight:700;color:var(--cz);display:flex;align-items:center;gap:8px}
+.usl .wiecej:after{content:"";width:22px;height:2px;background:currentColor;transition:width .2s}
+.usl:hover .wiecej:after{width:34px}
+/* pogotowie: przekrój budynku */
+.pog{background:var(--ciem);color:#e6e8eb}
+.pog h2{color:#fff}
+.pog .wst{color:#c9cdd2}
+.pog-uk{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(32px,5vw,80px);align-items:center;margin-top:48px}
+.przekroj{width:100%;height:auto}
+.systemy{list-style:none;margin:0;padding:0;columns:1}
+.systemy li{display:flex;gap:16px;align-items:baseline;padding:12px 0;border-top:1px solid #3a3c40}
+.systemy li:last-child{border-bottom:1px solid #3a3c40}
+.systemy .nr{flex:none;width:30px;height:30px;border-radius:50%;background:var(--cz);color:#fff;font:700 15px/30px Saira,sans-serif;text-align:center;transform:translateY(-2px)}
+.systemy b{color:#fff;font-weight:650}
+.pog-tel{margin-top:44px;display:flex;flex-wrap:wrap;gap:18px 36px;align-items:center;padding-top:34px;border-top:1px solid #3a3c40}
+.pog-tel .tel-duzy{font-size:clamp(36px,5vw,60px);color:#fff;line-height:1}
+.pog-tel p{max-width:430px;color:#c9cdd2;font-size:16px}
+/* dlaczego */
+.dlacz{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(32px,6vw,90px);align-items:start}
+.powody{list-style:none;margin:0;padding:0;counter-reset:p}
+.powody li{padding:22px 0;border-top:1px solid var(--linia);display:grid;grid-template-columns:52px 1fr;gap:6px 14px}
+.powody li:last-child{border-bottom:1px solid var(--linia)}
+.powody li svg{grid-row:span 2;width:40px;height:35px;margin-top:3px}
+.powody b{font-family:Saira,sans-serif;font-size:21px;font-weight:650;color:var(--ciem);line-height:1.2}
+.powody span{color:var(--mut);font-size:16px}
+/* kadra */
+.kadra{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:48px}
+.os{display:grid;grid-template-columns:180px 1fr;grid-template-rows:auto auto 1fr;column-gap:26px;align-content:start;background:#fff;padding:26px;border:1px solid var(--linia)}
+.os img{grid-row:1/4}
+.os>a{justify-self:start}
+.os img{width:180px;height:232px;object-fit:cover;object-position:50% 20%}
+.os h3{font-size:24px}
+.os .fun{margin-top:6px;color:var(--cz);font-weight:700;font-size:15px;line-height:1.4}
+.os p{margin-top:12px;color:var(--mut);font-size:15.5px}
+.os a{display:inline-block;margin-top:12px;font-weight:700;text-decoration:none;color:var(--ciem)}
+/* franczyza */
+.fr{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,90px);align-items:center}
+.fr .rys{background:var(--cz);color:#fff;padding:clamp(32px,5vw,64px);display:flex;flex-direction:column;justify-content:space-between;gap:40px;min-height:100%}
+.fr .rys svg{width:min(300px,70%);height:auto}
+.fr .rys p{font-size:17px;color:#fbe9ea;max-width:420px}
+.fr .rys b{display:block;font:700 clamp(26px,2.6vw,34px)/1.15 Saira,sans-serif;color:#fff;margin-bottom:12px}
+.fr{align-items:stretch}
+.fr ul{list-style:none;margin:26px 0 30px;padding:0}
+.fr li{padding:10px 0 10px 30px;position:relative;border-top:1px solid var(--linia)}
+.fr li:last-child{border-bottom:1px solid var(--linia)}
+.fr li:before{content:"";position:absolute;left:0;top:19px;width:14px;height:8px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 9'%3E%3Cpath d='M1 8L8 2L15 8' fill='none' stroke='%23af1a21' stroke-width='2.4'/%3E%3C/svg%3E") no-repeat;background-size:contain}
+.fr .cyt{font-family:Saira,sans-serif;font-size:20px;color:var(--ciem);margin-top:6px;line-height:1.35}
+/* kontakt */
+.kont{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(32px,6vw,90px)}
+.dane{margin-top:30px;display:grid;gap:22px}
+.dane div{padding-left:18px;border-left:3px solid var(--cz)}
+.dane small{display:block;color:var(--mut);font-size:14px;font-weight:600}
+.dane a,.dane b{font-family:Saira,sans-serif;font-size:21px;font-weight:650;color:var(--ciem);text-decoration:none;line-height:1.3}
+.dane span{display:block;font-size:16.5px}
+form{display:grid;grid-template-columns:1fr 1fr;gap:16px;background:var(--szary);padding:clamp(22px,3.5vw,40px)}
+form .cala{grid-column:1/-1}
+label{display:block;font-weight:700;font-size:14.5px;margin-bottom:6px;color:var(--ciem)}
+input,select,textarea{width:100%;font:16px Figtree,sans-serif;padding:13px 14px;border:1.5px solid #b9bfc6;background:#fff;color:var(--tx);border-radius:0}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--cz)}
+textarea{min-height:120px;resize:vertical}
+.zg{display:flex;gap:10px;font-size:14px;color:var(--mut);align-items:flex-start}
+.zg input{width:20px;height:20px;flex:none;margin-top:2px}
+.info{font-size:14px;color:var(--mut)}
+/* stopka */
+.stopka{background:var(--szary);color:#3d4146;border-top:1px solid var(--linia);padding:56px 0 30px;font-size:15.5px}
+.stopka .w{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:30px}
+.stopka h4{font:650 16px Saira,sans-serif;color:var(--ciem);margin:0 0 12px}
+.stopka a{text-decoration:none}
+.stopka a:hover{color:var(--cz)}
+.stopka ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.stopka .dol{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;align-items:center;border-top:1px solid var(--linia);padding-top:22px;margin-top:12px;font-size:14.5px}
+.wylinka-badge{display:inline-flex;align-items:center;gap:.4em;color:inherit;text-decoration:none;font-size:.875em;line-height:1;opacity:.85}
+.wylinka-badge:hover,.wylinka-badge:focus-visible{opacity:1}
+.wylinka-badge:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:2px}
+.wylinka-badge svg{width:18px;height:18px;flex:none;overflow:visible}
+.wylinka-badge b{font-weight:600}
+.wylinka-badge .wy-old{opacity:.45;transform-origin:40px 30px;transition:transform .32s cubic-bezier(.3,.7,.4,1),opacity .32s ease-out}
+.wylinka-badge .wy-pod{opacity:0;transition:opacity .2s ease-out .08s}
+.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:translate(9px,7px) rotate(9deg);opacity:0}
+.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:1}
+@media (prefers-reduced-motion:reduce){.wylinka-badge .wy-old,.wylinka-badge .wy-pod{transition:none}.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:none;opacity:.45}.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:0}}
+/* responsywność */
+@media (max-width:1180px){.menu{gap:16px}.menu a{font-size:15px}.nag .tel{display:none}}
+@media (max-width:980px){
+ .menu,.nag .strefa{display:none}
+ .burger{display:inline-flex}
+ .mmenu{position:fixed;left:0;right:0;top:var(--hh);bottom:0;background:#fff;z-index:49;padding:18px 24px 30px;overflow:auto}
+ .mmenu.otw{display:block}
+ .mmenu a{display:block;padding:15px 0;border-bottom:1px solid var(--linia);font-weight:700;font-size:19px;text-decoration:none;color:var(--ciem)}
+ .mmenu a.strefa{display:inline-flex;margin-top:22px;border-bottom:1.5px solid var(--gf);font-size:16px;padding:0 14px}
+ .mmenu .tel-duzy{display:block;margin-top:22px;font-size:28px;color:var(--cz);border:0}
+ .dwa,.pog-uk,.dlacz,.fr,.kont{grid-template-columns:1fr}
+ .drzwi+.drzwi{border-left:0;border-top:1px solid var(--linia)}
+ .uslugi{grid-template-columns:1fr;gap:22px}
+ .usl{display:grid;grid-template-columns:42% 1fr}
+ .usl .fot{aspect-ratio:auto;min-height:100%}
+ .usl .fot:after{display:none}
+ .usl .tr{padding:24px}
+ .kadra{grid-template-columns:1fr}
+ .stopka .w{grid-template-columns:1fr 1fr}
+ .hero .adr{display:none}
+}
+@media (max-width:760px){
+ :root{--hh:62px}
+ body{font-size:16.5px}
+ .logo img{width:140px}
+ .hero picture img{object-position:50% 50%}
+ .hero:after{background:linear-gradient(0deg,rgba(18,19,21,.92) 0%,rgba(18,19,21,.84) 50%,rgba(18,19,21,.62) 74%,rgba(18,19,21,.2) 92%,rgba(18,19,21,.05) 100%)}
+ .hero .w{padding-top:40px;padding-bottom:26px}
+ .dom{padding:0 0 20px 20px;border-left-width:4px}
+ .dom:after{left:-20px;width:20px;height:4px;bottom:-4px}
+ .dach{width:250px;margin-left:2px}
+ .dach path{stroke-width:4}
+ .dom h1{padding-top:12px}
+ .hero h1{font-size:clamp(29px,8vw,36px)}
+ .hero .lead{margin-top:14px;font-size:16.5px}
+ .hero .akcje{margin-top:24px;gap:16px 20px}
+ .hero .akcje .btn{min-height:50px;font-size:16px;padding:0 32px 0 18px}
+ .hero .p24 b{font-size:24px}
+ .usl{grid-template-columns:1fr}
+ .usl .fot{aspect-ratio:16/10}
+ .os{grid-template-columns:96px 1fr;column-gap:16px;padding:20px}
+ .os img{width:96px;height:124px;grid-row:1}
+ .os .naz{align-self:center}
+ .os>p,.os>a{grid-column:1/-1}
+ form{grid-template-columns:1fr}
+}
+@media (max-width:380px){.hero h1{font-size:28px}.hero .lead{font-size:16px}.dach{width:220px}}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"RealEstateAgent","name":"Moje Osiedle24","url":"https://mojeosiedle24.pl/","telephone":"+48602200600","email":"biuro@mojeosiedle24.pl","logo":"https://mojeosiedle24.pl/img/logo-480.webp","address":[{"@type":"PostalAddress","streetAddress":"ul. Suwalska 23","postalCode":"03-252","addressLocality":"Warszawa","addressCountry":"PL"},{"@type":"PostalAddress","streetAddress":"ul. Pszczyńska 13a","postalCode":"43-190","addressLocality":"Mikołów","addressCountry":"PL"}],"areaServed":["Mazowsze","Górny Śląsk"]}</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="dom" viewBox="0 0 54 46"><path d="M1 44H9V15L31 2L52 15V18" fill="none" stroke="#af1a21" stroke-width="3.6"/><path d="M19 23V19L31 11L44 19V43H19V38" fill="none" stroke="#4d4d4d" stroke-width="3.6"/></symbol>
+ <symbol id="dom-szary" viewBox="0 0 54 46"><path d="M1 44H9V15L31 2L52 15V18" fill="none" stroke="#9aa0a6" stroke-width="3.6"/><path d="M19 23V19L31 11L44 19V43H19V38" fill="none" stroke="#4d4d4d" stroke-width="3.6"/></symbol>
+</svg>
+
+<header class="nag">
+ <div class="w">
+  <a class="logo" href="./" aria-label="Moje Osiedle24 - strona główna"><img src="img/logo-480.webp" width="480" height="170" alt="Moje Osiedle24 - zarządzanie nieruchomościami"></a>
+  <nav class="menu" aria-label="Menu">
+   <a href="#o-nas">O nas</a><a href="#oferta">Oferta</a><a href="#pogotowie">Pogotowie 24/7</a><a href="#uprawnienia">Uprawnienia</a><a href="#franczyza">Franczyza</a><a href="#kontakt">Kontakt</a>
+  </nav>
+  <a class="strefa" href="https://tomojdom.pl/" rel="noopener"><svg viewBox="0 0 20 18" aria-hidden="true"><path d="M2 17V7L10 1.5L18 7V17H12V11H8V17Z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>Strefa mieszkańca</a>
+  <a class="tel" href="tel:+48602200600"><small>Infolinia i pogotowie 24/7</small><b>602 200 600</b></a>
+  <button class="burger" aria-expanded="false" aria-controls="mmenu">Menu</button>
+ </div>
+</header>
+<nav class="mmenu" id="mmenu" aria-label="Menu mobilne">
+ <a href="#o-nas">O nas</a><a href="#oferta">Oferta</a><a href="#pogotowie">Pogotowie 24/7</a><a href="#uprawnienia">Uprawnienia</a><a href="#franczyza">Franczyza</a><a href="#kontakt">Kontakt</a>
+ <a class="strefa" href="https://tomojdom.pl/" rel="noopener">Strefa mieszkańca - logowanie</a>
+ <a class="tel-duzy" href="tel:+48602200600">602 200 600</a>
+</nav>
+
+<main>
+<section class="hero">
+ <picture>
+  <source media="(max-width: 760px)" srcset="img/hero-tel-540.webp 540w, img/hero-tel-900.webp 900w" sizes="100vw" width="900" height="1706">
+  <img src="img/hero-1920.webp" srcset="img/hero-1280.webp 1280w, img/hero-1920.webp 1920w, img/hero-2560.webp 2560w" sizes="100vw" width="2560" height="1706" alt="Zadbane osiedle mieszkaniowe z zielenią i alejką między budynkami" fetchpriority="high">
+ </picture>
+ <div class="w">
+  <div class="dom-wrap">
+  <svg class="dach" viewBox="0 0 420 70" aria-hidden="true"><path d="M0 72V66L210 4L420 66V84" fill="none" stroke="#af1a21" vector-effect="non-scaling-stroke" stroke-linejoin="miter"/></svg>
+  <div class="dom">
+   <h1>Zarządzanie wspólnotami mieszkaniowymi z&nbsp;pogotowiem 24/7</h1>
+   <p class="lead">Administrowanie, księgowość, utrzymanie czystości i pogotowie techniczne dla osiedli na Mazowszu i Górnym Śląsku. Zawsze po stronie wspólnoty, nigdy dewelopera.</p>
+   <div class="akcje">
+    <a class="btn" href="#kontakt">Zapytaj o ofertę dla wspólnoty</a>
+    <a class="p24" href="tel:+48602200600"><small>Awaria? Dzwoń o każdej porze</small><b>602 200 600</b></a>
+   </div>
+  </div>
+  </div>
+ </div>
+ <p class="adr">Warszawa, ul. Suwalska 23<br>Mikołów, ul. Pszczyńska 13a</p>
+</section>
+
+<section class="sek" id="o-nas">
+ <div class="w">
+  <h2 class="tyt">Jedno osiedle, dwie strony tej samej sprawy</h2>
+  <p class="wst">W logo mamy dwa domy: szary to Państwa dom, czerwony to my, którzy go obejmujemy opieką. Inaczej pomagamy mieszkańcom, inaczej zarządowi wspólnoty, dlatego każdy ma tu swoją drogę.</p>
+  <div class="dwa">
+   <div class="drzwi">
+    <div class="gora"><svg class="dom-znak" aria-hidden="true"><use href="#dom-szary"/></svg><h3>Mieszkam na osiedlu</h3></div>
+    <ul>
+     <li><b>Awaria w budynku</b> - pogotowie techniczne odbiera telefon całą dobę, także w święta.</li>
+     <li><b>Saldo i dokumenty online</b> - stan opłat, rozliczenia i ogłoszenia w strefie mieszkańca.</li>
+     <li><b>Lokalne biuro obsługi</b> - często na terenie osiedla albo tuż obok.</li>
+     <li><b>Dyżury popołudniowe</b> - w godzinach ustalonych z zarządem, na Państwa nieruchomości.</li>
+    </ul>
+    <div class="akc">
+     <a class="btn obrys" href="https://tomojdom.pl/" rel="noopener">Logowanie mieszkańca</a>
+     <a class="tel-duzy" href="tel:+48602200600">602 200 600</a>
+    </div>
+   </div>
+   <div class="drzwi">
+    <div class="gora"><svg class="dom-znak" aria-hidden="true"><use href="#dom"/></svg><h3>Jestem w zarządzie wspólnoty</h3></div>
+    <ul>
+     <li><b>Organizacja wspólnoty</b> - NIP, REGON i uchwały zgodnie z ustawą o własności lokali.</li>
+     <li><b>Zebrania i uchwały</b> - przygotowanie corocznego zebrania właścicieli i projektów uchwał.</li>
+     <li><b>Księgowość i koszty</b> - rozliczenia, analiza kosztów i propozycje oszczędności.</li>
+     <li><b>Technika budynku</b> - książka obiektu, przeglądy okresowe, nadzór nad firmami.</li>
+    </ul>
+    <div class="akc">
+     <a class="btn" href="#kontakt">Zapytaj o ofertę</a>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="sek szara" id="oferta">
+ <div class="w">
+  <h2 class="tyt">Wszystko, czego potrzebuje osiedle, w jednych rękach</h2>
+  <p class="wst">Zaczynaliśmy od administrowania i zarządzania. Na prośbę wspólnot dołożyliśmy sprzątanie i pogotowie na wszystkie systemy w budynkach.</p>
+  <div class="uslugi">
+   <a class="usl" href="#kontakt">
+    <div class="fot"><img src="img/obsluga-720.webp" srcset="img/obsluga-720.webp 720w, img/obsluga-1200.webp 1200w" sizes="(max-width:760px) 100vw, (max-width:980px) 42vw, 400px" width="1200" height="800" alt="Spotkanie z zarządem wspólnoty nad dokumentami" loading="lazy"></div>
+    <div class="tr"><h3>Obsługa wspólnot mieszkaniowych</h3><p>Administrowanie i zarządzanie z obsługą księgową: wykaz lokali, ubezpieczenia, podatki, umowy z dostawcami, porady prawne i dostęp do salda przez internet.</p><span class="wiecej">Zakres obsługi</span></div>
+   </a>
+   <a class="usl" href="#kontakt">
+    <div class="fot"><img src="img/czystosc-720.webp" srcset="img/czystosc-720.webp 720w, img/czystosc-1200.webp 1200w" sizes="(max-width:760px) 100vw, (max-width:980px) 42vw, 400px" width="1200" height="801" alt="Sprzątanie klatki schodowej i holu w budynku" loading="lazy"></div>
+    <div class="tr"><h3>Utrzymanie czystości</h3><p>Klatki schodowe, windy i piwnice, tereny zielone, chodniki i parkingi, hale garażowe. Zimą odśnieżanie chodników, parkingów i dachów.</p><span class="wiecej">Co sprzątamy</span></div>
+   </a>
+   <a class="usl" href="#pogotowie">
+    <div class="fot"><img src="img/pogotowie-720.webp" srcset="img/pogotowie-720.webp 720w, img/pogotowie-1200.webp 1200w" sizes="(max-width:760px) 100vw, (max-width:980px) 42vw, 400px" width="1200" height="600" alt="Technik z pasem narzędziowym" loading="lazy" style="object-position:85% 50%"></div>
+    <div class="tr"><h3>Pogotowie 24h/7</h3><p>Pogotowie techniczne dla osiedli, które obsługujemy: kotłownie, wod-kan, C.O., elektryka, czujniki gazu, bramy, elektrozamki i monitoring.</p><span class="wiecej">Jakie systemy</span></div>
+   </a>
+  </div>
+ </div>
+</section>
+
+<section class="sek pog" id="pogotowie">
+ <div class="w">
+  <h2 class="tyt">Pogotowie zna każdy system w budynku</h2>
+  <p class="wst">Awarie nie czekają na godziny pracy biura. Dla obsługiwanych osiedli prowadzimy pogotowie techniczne na wszystkie instalacje, od kotłowni w piwnicy po bramę wjazdową.</p>
+  <div class="pog-uk">
+   <svg class="przekroj" viewBox="0 0 560 470" role="img" aria-label="Przekrój budynku z oznaczonymi systemami obsługiwanymi przez pogotowie">
+    <g fill="none" stroke-linecap="square">
+     <!-- teren i piwnica -->
+     <path d="M0 372H560" stroke="#6b6f75" stroke-width="2"/>
+     <path d="M110 372V452H470V372" stroke="#8a8f96" stroke-width="2.5"/>
+     <path d="M290 372V452" stroke="#55595f" stroke-width="2"/>
+     <!-- rampa do garażu -->
+     <path d="M470 400L540 372" stroke="#8a8f96" stroke-width="2.5"/>
+     <!-- bryła budynku w kształcie domu z logo -->
+     <path d="M110 372V150L290 60L470 150V372" stroke="#c9cdd2" stroke-width="3"/>
+     <path d="M110 300H470M110 228H470M110 156H470" stroke="#55595f" stroke-width="2"/>
+     <!-- pion instalacji -->
+     <path d="M250 452V150" stroke="#e2474f" stroke-width="2" stroke-dasharray="6 6"/>
+     <!-- okna -->
+     <g stroke="#6b6f75" stroke-width="2"><rect x="140" y="250" width="44" height="32"/><rect x="390" y="250" width="44" height="32"/><rect x="140" y="178" width="44" height="32"/><rect x="390" y="178" width="44" height="32"/><rect x="390" y="316" width="44" height="32"/></g>
+     <!-- wejście -->
+     <path d="M150 372V318H196V372" stroke="#c9cdd2" stroke-width="2.5"/>
+     <!-- brama wjazdowa -->
+     <path d="M16 372V330M66 372V330M16 340H66M16 360H66M28 340V372M41 340V372M54 340V372" stroke="#8a8f96" stroke-width="2"/>
+     <!-- kocioł -->
+     <rect x="140" y="398" width="54" height="40" stroke="#8a8f96" stroke-width="2"/>
+     <!-- brama garażowa -->
+     <path d="M420 372V452M420 392H468M420 412H468M420 432H468" stroke="#8a8f96" stroke-width="2"/>
+     <!-- kamera -->
+     <path d="M470 168L492 160V174Z" stroke="#c9cdd2" stroke-width="2"/>
+     <!-- czerwony kontur z logo obejmujący budynek -->
+     <path d="M80 452V140L290 30L500 140V160" stroke="#af1a21" stroke-width="6"/>
+     <path d="M60 452H80" stroke="#af1a21" stroke-width="6"/>
+    </g>
+    <g font-family="Saira,sans-serif" font-weight="700" font-size="15" text-anchor="middle">
+     <g><circle cx="167" cy="418" r="15" fill="#af1a21" stroke="#fff" stroke-width="2"/><text x="167" y="423.5" fill="#fff">1</text></g>
+     <g><circle cx="250" cy="336" r="15" fill="#af1a21" stroke="#fff" stroke-width="2"/><text x="250" y="341.5" fill="#fff">2</text></g>
+     <g><circle cx="330" cy="264" r="15" fill="#af1a21" stroke="#fff" stroke-width="2"/><text x="330" y="269.5" fill="#fff">3</text></g>
+     <g><circle cx="330" cy="192" r="15" fill="#af1a21" stroke="#fff" stroke-width="2"/><text x="330" y="197.5" fill="#fff">4</text></g>
+     <g><circle cx="444" cy="412" r="15" fill="#af1a21" stroke="#fff" stroke-width="2"/><text x="444" y="417.5" fill="#fff">5</text></g>
+     <g><circle cx="41" cy="310" r="15" fill="#af1a21" stroke="#fff" stroke-width="2"/><text x="41" y="315.5" fill="#fff">6</text></g>
+     <g><circle cx="173" cy="345" r="15" fill="#af1a21" stroke="#fff" stroke-width="2"/><text x="173" y="350.5" fill="#fff">7</text></g>
+     <g><circle cx="520" cy="190" r="15" fill="#af1a21" stroke="#fff" stroke-width="2"/><text x="520" y="195.5" fill="#fff">8</text></g>
+    </g>
+   </svg>
+   <ul class="systemy">
+    <li><span class="nr">1</span><span><b>Kotłownie</b> i węzły cieplne</span></li>
+    <li><span class="nr">2</span><span><b>Instalacje wod-kan i C.O.</b> w pionach i mieszkaniach</span></li>
+    <li><span class="nr">3</span><span><b>Instalacje elektryczne</b> części wspólnych</span></li>
+    <li><span class="nr">4</span><span><b>Czujniki gazu, tlenku węgla i LPG</b></span></li>
+    <li><span class="nr">5</span><span><b>Bramy garażowe</b> i hale postojowe</span></li>
+    <li><span class="nr">6</span><span><b>Bramy wjazdowe</b> na teren osiedla</span></li>
+    <li><span class="nr">7</span><span><b>Samozamykacze i elektrozamki</b> w drzwiach</span></li>
+    <li><span class="nr">8</span><span><b>Systemy nadzoru wizyjnego</b> i inne urządzenia</span></li>
+   </ul>
+  </div>
+  <div class="pog-tel">
+   <a class="tel-duzy" href="tel:+48602200600">602 200 600</a>
+   <p>Jeden numer na zgłoszenia o każdej porze dnia i nocy. Pogotowie obejmuje osiedla, które obsługujemy.</p>
+  </div>
+ </div>
+</section>
+
+<section class="sek" id="uprawnienia">
+ <div class="w dlacz">
+  <div>
+   <h2 class="tyt">Dlaczego wspólnoty nam ufają</h2>
+   <p class="wst">Współpraca z nami zdejmuje z zarządu wspólnoty większość obowiązków i daje pewność, że wszystko dzieje się zgodnie z prawem. Pracujemy na profesjonalnym oprogramowaniu, z archiwizacją danych i wygodną komunikacją.</p>
+  </div>
+  <ul class="powody">
+   <li><svg aria-hidden="true"><use href="#dom"/></svg><b>Działamy nieprzerwanie od 2006 roku</b><span>Doświadczenie zdobyte w najlepszych warszawskich firmach zarządzających.</span></li>
+   <li><svg aria-hidden="true"><use href="#dom"/></svg><b>Zawsze reprezentujemy wspólnotę</b><span>Nie pracujemy dla deweloperów, więc nie mamy konfliktu interesów.</span></li>
+   <li><svg aria-hidden="true"><use href="#dom"/></svg><b>Licencje zarządcy nr 14441 i 17307</b><span>Do tego certyfikat głównej księgowej, uprawnienia G1, G2, G3, SEP i IOP.</span></li>
+   <li><svg aria-hidden="true"><use href="#dom"/></svg><b>"Nie da się" i "nie wiem" u nas nie istnieją</b><span>Decyzje podejmujemy w dialogu z właścicielami lokali, każdy ma prawo głosu.</span></li>
+  </ul>
+ </div>
+ <div class="w">
+  <div class="kadra">
+   <div class="os">
+    <img src="img/sebastian-spyra.webp" width="597" height="768" alt="Sebastian Spyra" loading="lazy">
+    <div class="naz"><h3>Sebastian Spyra</h3><div class="fun">Zarządca nieruchomości, licencja nr 14441</div></div><p>Z branżą związany od początku kariery. Licencję zdobył w 2006 roku, ma też uprawnienia inspektora ochrony przeciwpożarowej i projektanta systemów zabezpieczeń technicznych.</p><a href="tel:+48601418856">601 418 856</a>
+   </div>
+   <div class="os">
+    <img src="img/justyna-piekarska-spyra.webp" width="597" height="768" alt="Justyna Piekarska-Spyra" loading="lazy">
+    <div class="naz"><h3>Justyna Piekarska-Spyra</h3><div class="fun">Zarządca nieruchomości, licencja nr 17307<br>Główna księgowa, certyfikat nr 2760/GK/2014</div></div><p>Odpowiada za całość procesów finansowych we wspólnotach. Zaczynała jako administrator, potem kierowała biurem.</p><a href="tel:+48601742992">601 742 992</a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="sek szara" id="franczyza">
+ <div class="w fr">
+  <div class="rys">
+   <svg viewBox="0 0 54 46" aria-hidden="true"><path d="M1 44H9V15L31 2L52 15V18" fill="none" stroke="#fff" stroke-width="2.6"/><path d="M19 23V19L31 11L44 19V43H19V38" fill="none" stroke="#f0c9cb" stroke-width="2.6"/></svg>
+   <p><b>Moje Osiedle24 na Twoim osiedlu</b>Ty znasz sąsiadów i budynki, my dajemy markę, oprogramowanie i doświadczenie zarządców z licencją.</p>
+  </div>
+  <div>
+   <h2 class="tyt">Mieszkasz na dużym osiedlu? Poprowadź z nami jego obsługę</h2>
+   <p class="wst">Rozwijamy markę Moje Osiedle24 w modelu franczyzy. Szukamy osób, które chcą obsługiwać wspólnoty u siebie, z naszym know-how, oprogramowaniem i wsparciem.</p>
+   <ul>
+    <li>masz wysoką kulturę osobistą i trzymasz się standardów etycznych,</li>
+    <li>lubisz działać i bierzesz sprawy w swoje ręce,</li>
+    <li>mówisz na temat, a przy tym potrafisz cierpliwie słuchać,</li>
+    <li>mieszkasz na dużym osiedlu mieszkaniowym.</li>
+   </ul>
+   <p class="cyt">Więc jak, porozmawiamy?</p>
+   <div style="margin-top:24px;display:flex;flex-wrap:wrap;gap:14px 22px;align-items:center">
+    <a class="btn" href="#kontakt" data-temat="franczyza">Porozmawiajmy o franczyzie</a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="sek" id="kontakt">
+ <div class="w kont">
+  <div>
+   <h2 class="tyt">Opowiedzcie nam o swoim osiedlu</h2>
+   <p class="wst">Każda wspólnota jest inna, dlatego ofertę przygotowujemy po rozmowie i obejrzeniu nieruchomości.</p>
+   <div class="dane">
+    <div><small>Infolinia i pogotowie 24/7</small><a href="tel:+48602200600">+48 602 200 600</a></div>
+    <div><small>E-mail</small><a href="mailto:biuro@mojeosiedle24.pl">biuro@mojeosiedle24.pl</a></div>
+    <div><small>Biuro Mazowsze</small><b>Warszawa</b><span>03-252 Warszawa, ul. Suwalska 23</span></div>
+    <div><small>Biuro Górny Śląsk</small><b>Mikołów</b><span>43-190 Mikołów, ul. Pszczyńska 13a</span></div>
+   </div>
+  </div>
+  <form onsubmit="event.preventDefault();this.querySelector('.info').textContent='To podgląd strony, formularz zostanie podłączony na docelowej stronie.'">
+   <div><label for="f-imie">Imię i nazwisko</label><input id="f-imie" autocomplete="name"></div>
+   <div><label for="f-tel">Telefon</label><input id="f-tel" type="tel" autocomplete="tel"></div>
+   <div class="cala"><label for="f-mail">E-mail</label><input id="f-mail" type="email" autocomplete="email"></div>
+   <div class="cala"><label for="f-temat">W jakiej sprawie?</label><select id="f-temat"><option>Oferta zarządzania dla wspólnoty</option><option>Utrzymanie czystości</option><option>Sprawa mieszkańca</option><option value="franczyza">Franczyza</option></select></div>
+   <div class="cala"><label for="f-tresc">Wiadomość</label><textarea id="f-tresc" placeholder="Np. adres osiedla, liczba lokali, czego potrzebujecie"></textarea></div>
+   <label class="zg cala"><input type="checkbox"> Akceptuję zasady przetwarzania danych osobowych (RODO).</label>
+   <div class="cala"><button class="btn" type="submit">Wyślij wiadomość</button></div>
+   <p class="info cala" aria-live="polite"></p>
+  </form>
+ </div>
+</section>
+</main>
+
+<footer class="stopka">
+ <div class="w">
+  <div>
+   <img src="img/logo-240.webp" width="240" height="85" alt="Moje Osiedle24" loading="lazy" style="width:170px;margin-bottom:14px">
+   <p>ESHOME POLSKA Sebastian Spyra<br>NIP 635-155-30-29</p>
+  </div>
+  <div><h4>Oferta</h4><ul><li><a href="#oferta">Obsługa wspólnot</a></li><li><a href="#oferta">Utrzymanie czystości</a></li><li><a href="#pogotowie">Pogotowie 24h/7</a></li><li><a href="#franczyza">Franczyza</a></li></ul></div>
+  <div><h4>Biura</h4><ul><li>03-252 Warszawa, ul. Suwalska 23</li><li>43-190 Mikołów, ul. Pszczyńska 13a</li></ul></div>
+  <div><h4>Kontakt</h4><ul><li><a href="tel:+48602200600">+48 602 200 600</a></li><li><a href="mailto:biuro@mojeosiedle24.pl">biuro@mojeosiedle24.pl</a></li><li><a href="https://tomojdom.pl/" rel="noopener">Strefa mieszkańca</a></li></ul></div>
+  <div class="dol">
+   <span>&copy; <span id="rok">2026</span> Moje Osiedle24. Polityka prywatności</span>
+   <a class="wylinka-badge" href="https://wylinka.pl/?utm_source=mojeosiedle24.pl&amp;utm_medium=stopka&amp;utm_campaign=wykonanie" rel="noopener" title="Strona wykonana przez Wylinka"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false" fill="currentColor"><path d="M9.8 22.8l-1.2-7.9 2.2-3.7 15.5 4.6-.5 1.5-7.2 5.5 4.7 15.6 5-15.6 7 0 4.1 12.7-4.2-.9-2.6 1.8-.8-2.2-5.3 15.6-4.3 0 .4 .2-2.1 2.8-1.3-1.1 1.1-1.4-3.1 .2-.1-1.7 2.2-.1-5.7-16.5-4.8 .6-.8 3.1 0 .5-.3 .5 .8 2.2-1.6 .5-.4-1.3-.8 1.6-1.5-.8 .8-1.6-1.4 .6-.6-1.6 2.3-.8 .2-.4 1.3-4.8 5.9-.8-2.4-6.9zM15.2 13.7l-.1-.4-.4 .8-.1 .8 .1 1 .1 .4 .3 .7 .3-.9 .1-.7 0-.8z"/><path class="wy-pod" d="M37.1 49.8l-4.5-13.3 2.6-1.8 4.2 .9 .9 2.8 3-9.7 0-.5 .1-.8 3.2-8.4 .5-1 .6-1 .9-1.1 1.3-1 1.1-.7 1.4-.5 1.4-.3 .7 0 .9 0 1.2 .3 1.4 .6 .8 .5 .7 .7 .6 .7 .5 .9 .3 .9 .1 .9 0 .8-.2 .9-.5 .9-.5 .6-.7 .5-.7 .3-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.6-.1-.6-.3-.7-.4-.5-.4-.4-.5-.3-.6-.3-.7 0-.7 .1-.6 .1-.5 .4-.5 .5-.3 .5-.2 .7-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1-2.1-2.8 .4-.2z"/><path class="wy-old" d="M40.8 50l.4-.2-4.1 0-4.2-12.5 2.5-1.7 4.3 .9 .6 1.9 .6-1.6 0-.3 2.4-7.8 0-.5 .1-.8 3.2-8.4 .4-.8 .6-.9 .9-1.2 .9-.9 1.3-.8 1.4-.6 1.2-.3 1.4-.1 1.3 .1 .6 .2 .8 .3 1.1 .6 .9 .7 .7 .9 .5 .9 .3 .9 .1 1.1-.1 .9-.3 .9-.4 .7-.6 .7-.6 .4-.6 .2-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.5-.1-.6-.2-.6-.3-.5-.4-.5-.5-.3-.6-.3-.7-.1-.6 0-.6 .1-.6 .3-.6 .5-.3 .4-.2 .5-.1 .5-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1zM49.6 17.1l.6 1.7-1.5 1.9 .4 .4 1.8-2.1-.7-2.1zM48.1 28.3l.5 1.8-1.7 1.8 .4 .4 1.9-2-.6-2.2zM37.9 41.7l1.7-1.5-.4-.4-1.7 1.4zM42.6 38.7l-1.5 2.8 1.1 2-1.3 2.6 .5 .2 1.5-2.8-1.1-2 1.4-2.5z"/></svg><span>wykonanie: <b>Wylinka</b></span></a>
+  </div>
+ </div>
+</footer>
+<script>
+(function(){var b=document.querySelector('.burger'),m=document.getElementById('mmenu');
+b.addEventListener('click',function(){var o=m.classList.toggle('otw');b.setAttribute('aria-expanded',o);b.textContent=o?'Zamknij':'Menu'});
+m.addEventListener('click',function(e){if(e.target.tagName==='A'&&e.target.getAttribute('href').charAt(0)==='#'){m.classList.remove('otw');b.setAttribute('aria-expanded',false);b.textContent='Menu'}});
+document.getElementById('rok').textContent=new Date().getFullYear();
+document.querySelectorAll('[data-temat]').forEach(function(a){a.addEventListener('click',function(){document.getElementById('f-temat').value=a.dataset.temat})});
+})();
+</script>
+</body>
+</html>
